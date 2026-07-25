@@ -1,0 +1,23 @@
+From: noreply@github.com
+To: lohith@gmail.com
+Subject: [GitHub] Please verify your email address
+Date: Mon, 09 Jun 2026 10:30:00 +0000
+Message-ID: <01234567@github.com>
+Reply-To: noreply@github.com
+
+Hey lohith,
+
+Please verify your email address to complete your 
+GitHub account setup.
+
+Verify email address:
+https://github.com/users/email_verification/12345
+
+If you did not sign up for GitHub, you can ignore 
+this email.
+
+Thanks,
+The GitHub Team
+
+You're receiving this email because a GitHub account 
+was recently registered with this address.ss

@@ -1,0 +1,32 @@
+From: security@paypa1-support.com
+To: victim@gmail.com
+Subject: URGENT: Your PayPal account has been limited!
+Date: Mon, 09 Jun 2026 03:17:42 +0000
+Message-ID: <fake123@paypa1-support.com>
+Reply-To: noreply@totally-legit-paypal.ru
+
+Dear PayPal Customer,
+
+We have detected unusual activity on your account. Your account 
+has been LIMITED and will be PERMANENTLY CLOSED within 24 hours 
+unless you verify your information immediately.
+
+Click here to verify your account now:
+http://paypa1-security-update.xyz/verify?user=victim@gmail.com
+
+You must confirm your:
+- Full name
+- Credit card number
+- Social Security Number
+- Date of birth
+
+If you do not verify within 24 HOURS your account will be 
+permanently suspended and all funds will be frozen.
+
+Click this link IMMEDIATELY:
+http://paypa1-security-update.xyz/login
+
+This is your FINAL WARNING.
+
+PayPal Security Team
+http://www.paypa1.com
